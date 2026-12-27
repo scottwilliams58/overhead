@@ -40,7 +40,7 @@ header{position:absolute;top:calc(28px + env(safe-area-inset-top));left:48px;rig
 #dest h1 span{display:block}#dest h1 small{display:block;font-size:max(18px,.3em);font-weight:500;line-height:1.2;letter-spacing:0;margin-left:5px}#dest h1 span+small{margin-top:.35em}
 #ground{position:absolute;left:48px;right:48px;bottom:calc(16px + env(safe-area-inset-bottom));color:var(--t4)}
 #facts{display:flex;justify-content:space-between;font-size:38px;font-weight:600;line-height:1.1;font-variant-numeric:tabular-nums;white-space:nowrap}
-footer{font-size:14px;font-weight:400;margin-top:10px;display:flex;justify-content:space-between}footer a{color:inherit;text-decoration:none}
+footer{font-size:14px;font-weight:400;margin-top:10px;display:flex;justify-content:space-between;gap:12px}footer a{color:inherit;text-decoration:none}
 .empty #facts{visibility:hidden}
 #sheet{position:fixed;top:0;right:0;bottom:0;left:0;background:var(--t1);color:var(--t4);display:flex;flex-direction:column}
 #sheet[hidden]{display:none}
@@ -72,7 +72,7 @@ h2{font-size:38px;font-weight:800;line-height:1.1;margin-bottom:6px}#ask p{font-
   <header><div><div id="flight"></div><div id="airline"></div><div id="type"></div></div><div id="side"><button id="place" type="button">Choose location</button><button id="pick" type="button" aria-pressed="false">Closest flight with details</button></div></header>
   <section id="dest"><h1 id="to">Looking up</h1><p id="doing"></p><p id="from"></p></section>
   <div id="ground"><div id="facts"><span id="alt"></span><span id="speed"></span><span id="dist"></span></div>
-    <footer><a id="credit" href="https://adsb.fi/">Flight data: adsb.fi</a><span id="status"></span></footer></div>
+    <footer><a id="credit" href="https://adsb.fi/">Flight data: adsb.fi</a><span id="status"></span><a href="https://github.com/scottwilliams58/overhead">GitHub</a></footer></div>
 </main>
 <div id="sheet" hidden>
   <div id="ask"><h2>Which sky should this watch?</h2><p>Move the map until the circle covers your area. A rough spot is fine.</p></div>
