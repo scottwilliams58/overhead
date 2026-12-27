@@ -64,3 +64,7 @@ Aircraft broadcast their position but not their destination. Overhead looks up t
 - **Airport positions:** [OurAirports](https://ourairports.com/), public domain.
 - **Map:** [OpenFreeMap](https://openfreemap.org/), © [OpenMapTiles](https://www.openmaptiles.org/), data from [OpenStreetMap](https://www.openstreetmap.org/copyright), drawn with [MapLibre GL JS](https://maplibre.org/) ([license](vendor/maplibre-LICENSE.txt)).
 - **Fonts:** Unbounded ([license](fonts/unbounded-OFL.txt)) and Outfit ([license](fonts/outfit-OFL.txt)), both under the SIL Open Font License.
+
+## License
+
+Overhead's own code and artwork are under the [MIT License](LICENSE). The fonts, the map library and the data services above keep their own terms.
